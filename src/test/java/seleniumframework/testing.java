@@ -27,6 +27,13 @@ public class testing extends baseclass{
     			 , ("/html/body/div[1]/div/div/div/div/div[1]/div[2]/form/div/div/div[1]/div[2]/input"));
     	 enter(pass,"rajeshtony3108",Keys.ENTER); 
 	}
+     
+     @Override
+    public void quit() {
+    	// TODO Auto-generated method stub
+    	super.quit();
+    }
+     
 	}
 
 	

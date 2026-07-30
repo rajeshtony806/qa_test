@@ -22,7 +22,7 @@ import net.bytebuddy.asm.Advice.Return;
 
 public class baseclass implements basemethod {
     long timeout=25;
-	long maxwaittime=10;   
+	long maxwaittime=15;   
     
     
     
