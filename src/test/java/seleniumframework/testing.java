@@ -18,6 +18,7 @@ public class testing extends baseclass{
 		click(signin);
 		System.out.println(driver.getTitle());
 		}
+	
      @AfterMethod
 	void signin() {
 		
@@ -26,15 +27,13 @@ public class testing extends baseclass{
     	 WebElement pass=element(baseenum.xpath
     			 , ("/html/body/div[1]/div/div/div/div/div[1]/div[2]/form/div/div/div[1]/div[2]/input"));
     	 enter(pass,"rajeshtony3108",Keys.ENTER); 
-	}
+    	 driver.quit();
      
-     @Override
-    public void quit() {
-    	// TODO Auto-generated method stub
-    	super.quit();
+	}
+    
     }
      
-	}
+	
 
 	
 	

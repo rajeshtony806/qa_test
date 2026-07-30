@@ -36,7 +36,7 @@ public class baseclass implements basemethod {
 	  driver.manage().window().maximize();
 	  driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(timeout));
 	  driver.get(url);
-	   wait=new WebDriverWait(driver, Duration.ofSeconds(maxwaittime));
+	  wait=new WebDriverWait(driver, Duration.ofSeconds(maxwaittime));
 	}
 
 	
